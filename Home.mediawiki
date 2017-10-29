@@ -1,6 +1,5 @@
 
 # [[Home Light]]
-
 Controlling 733 Mhz radio controlled sockets with a raspberry pi and a web interface.
 
 # [[Room Temperature]]
